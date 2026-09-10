@@ -5,7 +5,8 @@ Here, I have created a detailed walkthrough of the my entire project/product dev
 The structure of this wiki is as follows:
 
 1. The essence of the project (Short Summary)
-2. Expanding on the problem statement and understanding the stakeholders
-3. Defining the Product/Solution and
-4. Designing the System Architecture 
-5. The Code
+2. Understanding the stakeholders
+3. Expanding on the problem statement 
+4. Defining the Product/Solution and
+5. Designing the System Architecture 
+6. The Code
