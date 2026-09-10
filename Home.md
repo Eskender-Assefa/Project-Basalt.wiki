@@ -7,6 +7,6 @@ The structure of this wiki is as follows:
 1. The essence of the project (Short Summary)
 2. Understanding the stakeholders
 3. Expanding on the problem statement 
-4. Defining the Product/Solution and
-5. Designing the System Architecture 
-6. The Code
+4. The Market Alternatives
+5. Defining the Product/Solution 
+6. Designing the System Architecture 
